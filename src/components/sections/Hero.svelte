@@ -2,21 +2,23 @@
 	import Button from '$components/atoms/Button.svelte';
 </script>
 
-<div class="p-2 sm:h-svh sm:p-6">
-	<div class="relative h-full overflow-hidden rounded-3xl border border-foreground/15">
+<div class="grid min-h-svh place-items-center p-2 sm:block sm:h-svh sm:p-6">
+	<div
+		class="relative w-full overflow-hidden rounded-3xl border border-foreground/15 sm:flex sm:h-full sm:flex-col"
+	>
 		<div class="absolute top-1/2 left-1/2 h-1 w-1">
 			<div class="h-50 w-50 -translate-x-90 -translate-y-48 rounded-full bg-primary/50"></div>
 		</div>
-		<div class="@container h-full bg-card/20 p-4 backdrop-blur-[140px] md:p-7">
-			<div class="relative flex items-center justify-between pb-4 @md:justify-center">
-				<div class="flex items-center gap-2 @md:absolute @md:left-0 @md:gap-4">
+		<div class="@container flex flex-col bg-card/20 p-4 backdrop-blur-[140px] md:p-7 sm:flex-1">
+			<div class="relative flex items-center justify-center pb-4">
+				<div class="absolute left-0 flex items-center gap-2 @md:gap-4">
 					{#each ['bg-ctp-red-200', 'bg-accent', 'bg-ctp-blue-200'] as color (color)}
 						<div class={`h-3 w-3 rounded-full @md:h-5 @md:w-5 ${color}`}></div>
 					{/each}
 				</div>
 				<p class="text-xl tracking-wider opacity-60">./pandev</p>
 			</div>
-			<div class="flex h-full flex-col items-center justify-center py-6 sm:p-0">
+			<div class="flex flex-col items-center justify-center py-6 text-center sm:flex-1 sm:p-0">
 				<img
 					class="w-50 drop-shadow-[0_12px_var(--color-background)] md:w-auto"
 					src="/images/logo.svg"
@@ -54,9 +56,13 @@
 					</div>
 
 					<p class="text-base drop-shadow-[0_12px_var(--color-background)] md:text-2xl">
-						Pandev is where the fun tech talks take place
+						AI, Embedded Systems, Professional Workflows, <br /> Career Advice, and a lot more!
 					</p>
-					<Button variant="cta" href="https://discord.gg/pandesal-dev" class="md:px-8 md:py-4">
+					<Button
+						variant="cta"
+						href="https://discord.com/invite/MRFCy6srxd"
+						class="md:px-8 md:py-4"
+					>
 						<span class="iconify text-2xl text-white mingcute--discord-fill md:text-[2.5rem]"
 						></span>
 						<span class="text-xl font-bold text-white md:text-2xl">Join PanDev</span>
