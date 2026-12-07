@@ -54,7 +54,7 @@
 					</div>
 
 					<p class="text-base drop-shadow-[0_12px_var(--color-background)] md:text-2xl">
-						Pandev is where the fun tech talks take place
+						AI, Embedded Systems, Professional Workflows, <br /> Career Advice, and a lot more!
 					</p>
 					<Button
 						variant="cta"
