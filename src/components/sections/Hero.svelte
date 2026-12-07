@@ -56,7 +56,11 @@
 					<p class="text-base drop-shadow-[0_12px_var(--color-background)] md:text-2xl">
 						Pandev is where the fun tech talks take place
 					</p>
-					<Button variant="cta" href="https://discord.gg/pandesal-dev" class="md:px-8 md:py-4">
+					<Button
+						variant="cta"
+						href="https://discord.com/invite/MRFCy6srxd"
+						class="md:px-8 md:py-4"
+					>
 						<span class="iconify text-2xl text-white mingcute--discord-fill md:text-[2.5rem]"
 						></span>
 						<span class="text-xl font-bold text-white md:text-2xl">Join PanDev</span>
