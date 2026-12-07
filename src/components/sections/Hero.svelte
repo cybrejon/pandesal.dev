@@ -60,7 +60,7 @@
 					</p>
 					<Button
 						variant="cta"
-						href="https://discord.com/invite/MRFCy6srxd"
+						href="https://discord.gg/pandesal-dev"
 						class="md:px-8 md:py-4"
 					>
 						<span class="iconify text-2xl text-white mingcute--discord-fill md:text-[2.5rem]"
